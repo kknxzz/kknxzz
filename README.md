@@ -8,7 +8,7 @@ computer science, entrepreneur, international robotics comp winner & finalist, d
 known langs:
 golang, java, js/ts(x), html+css, react(+native), python, c++
 
-i use CachyOS and macOS for daily use
+i main CachyOS and macOS for daily use
 
 -----
 contact me @ levin@ferriteworks.com for inquiries
