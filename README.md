@@ -1,8 +1,3 @@
-<p align="left">
-  <img src="IMG_8657.jpg" alt="flower" width="500" height="100">
-</p>
-
-
 hey, im lyne (levin)
 
 -----
@@ -13,8 +8,7 @@ computer science, entrepreneur, international robotics comp winner & finalist, d
 known langs:
 golang, java, js/ts(x), html+css, react(+native), python, c++
 
-main OS:
-cachyOS
+i use CachyOS and macOS for daily use
 
 -----
 contact me @ levin@ferriteworks.com for inquiries
